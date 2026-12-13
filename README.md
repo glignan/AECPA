@@ -7,7 +7,7 @@
 AECPA es una aplicación para el análisis de series temporales. Este
 documento describe, paso a paso, el uso de sus principales herramientas:
 análisis espectral, extracción de componentes mediante un filtro pasa
-banda, correlación de Pearson, correlación cruzada, análisis de
+banda Butterworth, correlación de Pearson, correlación cruzada, análisis de
 regresión y predicción con modelos ARIMA/SARIMAX.
 
 Las instrucciones se acompañan de capturas de pantalla de la interfaz.
@@ -100,6 +100,8 @@ posteriormente para configurar el filtro pasa banda:
   <img src="data/13.png" width="50%" height="50%"></img>
 </p>
 ### Análisis espectral: filtro pasa banda
+
+Para la extracción de los componentes de la serie temporal se utiliza un filtro pasa banda de tipo **Butterworth**. Este filtro permite seleccionar las componentes comprendidas entre las frecuencias límite especificadas para cada pico del espectro.
 
 <p align="center">
   <img src="data/14.png" width="50%" height="50%"></img>
